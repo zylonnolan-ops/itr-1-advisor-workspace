@@ -1,0 +1,1 @@
+This is ITR-1 Advisor Workspace, a local-first preparation tool for Indian income tax return form ITR-1 for assessment year twenty twenty six, twenty seven. It is designed for one preparer managing multiple client returns, with privacy, review, and official filing boundaries built in from the start.

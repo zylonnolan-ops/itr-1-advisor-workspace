@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:10,619
+Hi, this is ITR-1 Advisor Workspace, a local-first app for preparing Indian ITR-1 returns for assessment year 2026-27.
+
+2
+00:00:10,619 --> 00:00:20,647
+It starts with an encrypted vault, so client records and tax documents stay on the preparer's device.
+
+3
+00:00:20,647 --> 00:00:33,626
+The dashboard lets one preparer manage multiple clients and track each return from draft to review, export, submission, verification pending, and verified.
+
+4
+00:00:33,626 --> 00:00:49,554
+The app checks ITR-1 eligibility, captures taxpayer details, income, deductions, tax payments, bank details, and challans, then compares the old and new tax regimes side by side.
+
+5
+00:00:49,554 --> 00:01:03,712
+It can attach Form 16, AIS/TIS, and Form 26AS PDFs, suggest extracted values with source-page context, and requires every imported value to be confirmed.
+
+6
+00:01:03,712 --> 00:01:11,971
+Before export, blockers catch missing fields, ineligible cases, unresolved review items, and unconfirmed data.
+
+7
+00:01:11,971 --> 00:01:24,949
+Finally, it creates a review PDF and preparation JSON, then guides official portal submission and verification tracking without logging into the portal.
